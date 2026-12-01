@@ -44,13 +44,17 @@
 - Docker
 - VS Code
 
----
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SujalGujar&show_icons=true&theme=tokyonight)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SujalGujar&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub Stats" />
+</p>
 
----
+<p align="center">
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
+</p>
+
 
 ## 🤝 Connect With Me
 
