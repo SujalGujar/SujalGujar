@@ -24,30 +24,48 @@
 ### Frontend Development
 - HTML5, CSS3, JavaScript (ES6+), TypeScript
 - React.js, Next.js
-- Tailwind CSS, Material UI, Shadcn UI
-- Redux Toolkit, React Hook Form, Framer Motion
+- Tailwind CSS, Material UI, shadcn/ui
+- Redux, React Hook Form, Framer Motion
 
 ### Backend Development
 - Node.js, Express.js
-- RESTful API Development
-- JWT Authentication and RBAC
 - Python
+- REST API Development
+- JWT Authentication and RBAC
 
 ### Database & ORM
-- MongoDB
-- PostgreSQL
+- MongoDB, PostgreSQL
 - Redis
 - Prisma ORM
 
 ### Tools & Technologies
-- Git, GitHub, Postman
-- Docker, VS Code
-- Antigravity, AI-assisted Development
+- Git, GitHub
+- Postman
+- Docker
+- VS Code
 
 ---
 
-## 📌 Featured Repositories
+## 📊 GitHub Statistics
 
-| Repository | GitHub Link |
-|---|---|
-| Anvi-project
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SujalGujar&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujalGujar&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+- 📧 **Email:** sujalgurjar919@gmail.com
+- 💻 **GitHub:** [SujalGujar](https://github.com/SujalGujar)
+- 💼 **LinkedIn:** [Sujal Gujar](https://www.linkedin.com/in/sujal-gujar-96-225035a/details/experience/)
+
+---
+
+<p align="center">
+  <b>Building. Learning. Improving. Every Day. 🚀</b>
+</p>
