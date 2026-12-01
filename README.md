@@ -46,15 +46,9 @@
 
 ---
 
-## 📊 GitHub Statistics
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SujalGujar&show_icons=true&theme=tokyonight)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SujalGujar&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujalGujar&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SujalGujar&layout=compact&theme=tokyonight)
 
 ---
 
