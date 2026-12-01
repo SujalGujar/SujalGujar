@@ -25,54 +25,33 @@
 ### Frontend Development
 - HTML5, CSS3, JavaScript (ES6+), TypeScript
 - React.js, Next.js
-- Tailwind CSS, Material UI, shadcn/ui
-- Framer Motion, Redux Toolkit
-- React Hook Form
+- Tailwind CSS, Material UI, Shadcn UI
+- Redux Toolkit, React Hook Form, Framer Motion
 
 ### Backend Development
 - Node.js, Express.js
+- RESTful API Development
+- JWT Authentication, Role-Based Access Control
 - Python
 
 ### Database & ORM
-- MongoDB
-- PostgreSQL
+- MongoDB, PostgreSQL
 - Redis
 - Prisma ORM
 
 ### Tools & Technologies
-- Git & GitHub
-- Postman
-- Docker
-- VS Code
+- Git, GitHub, Postman
+- Docker, VS Code
+- Antigravity, AI-assisted Development
 
 ---
-
-## 🚀 My Projects
-
-### 1. Society Management System
-[View Repository](https://github.com/htechsolution98-del/Society-Management-Frontend)
-
-### 2. MG School – Admin Panel
-[View Repository](https://github.com/htechsolution98-del/MG-SCHOOL)
-
-### 3. Billing & Stock Management
-[View Repository](https://github.com/htechsolution98-del/Billing-and-Stock-Management-Frontend)
-
-### 4. Ginera College
-[View Repository](https://github.com/SujalGujar/GineracollegeMain-01)
-
-### 5. Fintrade – Fintech Education Platform
-[View Repository](https://github.com/SujalGujar/fintrade-frontend)
-
----
-
 
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=SujalGujar&show_icons=true&theme=tokyonight"
-    alt="Sujal's GitHub Statistics"
+    alt="GitHub Statistics"
   />
 </p>
 
@@ -83,18 +62,16 @@
   />
 </p>
 
-
 ---
 
 ## 🤝 Connect With Me
 
 <p>
-  📧 Email: sujalgurjar919@gmail.com
+  📧 Email: <a href="mailto:sujalgurjar919@gmail.com">sujalgurjar919@gmail.com</a>
 </p>
 
 <p>
-  💻 GitHub:
-  <a href="https://github.com/SujalGujar">SujalGujar</a>
+  💻 GitHub: <a href="https://github.com/SujalGujar">SujalGujar</a>
 </p>
 
 <p>
